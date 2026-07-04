@@ -16,5 +16,5 @@ cookies.txt
 debug.log
 conversion_history.json
 logs/
-reports/
+/reports/
 .nostall/logs/
